@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Danger Site Studio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #080d19;
+  color: #f5f7ff;
+  font-family: Arial, sans-serif;
+}
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #202a40;
+}
+.logo { font-size: 22px; font-weight: bold; }
+.logo span { color: #42b9ff; }
+nav a {
+  color: #b8c5d9;
+  text-decoration: none;
+  margin-left: 20px;
+}
+.hero {
+  text-align: center;
+  padding: 100px 20px 85px;
+  background: radial-gradient(ellipse, #142c50, #080d19 70%);
+}
+.tag {
+  color: #48c4ff;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+h1 { font-size: clamp(38px, 7vw, 65px); margin: 22px 0; }
+h1 span { color: #42b9ff; }
+.hero p {
+  color: #aab8ce;
+  max-width: 650px;
+  margin: 0 auto 30px;
+  line-height: 1.8;
+}
+.btn {
+  display: inline-block;
+  padding: 14px 25px;
+  background: #168bd8;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+}
+section { padding: 65px 8%; }
+.section-title { text-align: center; margin-bottom: 35px; }
+.section-title p { color: #9aa9bf; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.card {
+  background: #111c30;
+  padding: 27px;
+  border: 1px solid #263b59;
+  border-radius: 12px;
+}
+.card h3 { color: #51bdff; }
+.card p { color: #aab8ce; line-height: 1.7; }
+.contact {
+  text-align: center;
+  background: #101b2e;
+  border-radius: 15px;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8293aa;
+  border-top: 1px solid #202a40;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">DANGER <span>SITE</span></div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#work">Our Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">INDEPENDENT GAME DEVELOPMENT STUDIO</div>
+  <h1>Build Better Games<br><span>With Better Assets.</span></h1>
+  <p>
+    Welcome to Danger Site Studio.
+    We create useful Unity tools, game-ready
+    resources and development assets to help
+    creators build better gaming experiences.
+  </p>
+  <a class="btn" href="#work">Explore Our Work</a>
+</div>
+
+<section id="about">
+  <div class="section-title">
+    <h2>About Our Studio</h2>
+    <p>Creative resources for game developers.</p>
+  </div>
+  <p style="text-align:center;color:#aab8ce;line-height:1.9;max-width:750px;margin:auto">
+    Danger Site Studio focuses on developing
+    practical, optimized and easy-to-use resources
+    for Unity developers, indie studios and game creators.
+    Our mission is to make game development easier
+    through useful tools and quality assets.
+  </p>
+</section>
+
+<section id="work">
+  <div class="section-title">
+    <h2>What We Create</h2>
+    <p>Our development categories</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>Unity Tools</h3>
+      <p>Useful scripts and tools designed to improve development workflows.</p>
+    </div>
+    <div class="card">
+      <h3>3D Assets</h3>
+      <p>Game-ready 3D resources and environments for developers.</p>
+    </div>
+    <div class="card">
+      <h3>Game Systems</h3>
+      <p>Reusable systems and development resources for Unity projects.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact" style="padding:45px 20px">
+    <h2>Get In Touch</h2>
+    <p style="color:#aab8ce">Questions or product support?</p>
+    <p>Contact: YOUR_EMAIL_HERE</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Danger Site Studio. All rights reserved.
+</footer>
+
+</body>
+</html>
